@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+trace-*.txt
+minio-go/go.sum
+minio-go/minio-go
